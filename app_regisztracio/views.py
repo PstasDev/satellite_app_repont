@@ -48,6 +48,7 @@ def regisztracio(request):
 def valaszto(request):
     context = {
         'linkek': [
+            {'url': 'repont', 'nev': 'RePont', },                   # fix
         ]
         }
     
