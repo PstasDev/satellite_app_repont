@@ -1,1 +1,1 @@
-﻿Ez egy szatellitapplikáció az app.szlg.info app_codeweek applikációjához.
+﻿Ez egy szatellitapplikáció az app.szlg.info app_repont applikációjához.
